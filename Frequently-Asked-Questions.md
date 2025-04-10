@@ -2,7 +2,7 @@
 Through the power of **\#FOIA** (or in this case, "WVFOIA", specifically [W.Va. Code § 29B-1-1 et. seq.](https://code.wvlegislature.gov/29B-1-1/)). See the [Data Sources](https://wv-gov-flights.pages.dev/data-sources) page for more information and the records as they were released from the respective public bodies.
 
 ### Does this include all aircraft used or owned by West Virginia government(s)?
-No. This data currently only includes trips on aircraft owned & operated by the West Virginia State Aviation Division. This includes usage by the West Virginia State Police, West Virginia Attorney General's Office, and more, but does not include aircraft owned & operated by the US Government or the West Virginia National Guard (however WVNG executives have used state aircraft in just a few instances, [\[source\]](https://wv-gov-flights.pages.dev/trips?search=guard)).
+No. This data currently only includes trips on aircraft owned & operated by the [West Virginia State Aviation Division](https://aviation.wv.gov). This includes usage by the West Virginia State Police, West Virginia Attorney General's Office, and more, but does not include aircraft owned & operated by the US Government or the West Virginia National Guard (however WVNG executives have used state aircraft in just a few instances, [\[source\]](https://wv-gov-flights.pages.dev/trips?search=guard)).
 
 Additionally other entities, like West Virginia University (see [wvu-flights](https://github.com/AustinDizzy/wvu-flights)), may contract to private travel service providers instead of using services offered by the State.
 
